@@ -1,0 +1,9 @@
+Date : 25/12/2026
+
+Toolchain (g++ 16.2, CMake, Make, Git, Python + NumPy)	Done
+Phase 0: train the model in Python and export it	Done
+A trained model file (mnist_mlp.nrx), which holds 101,770 learned numbers in our own NRX1 format.
+A reference file (reference.bin), which holds 100 test images and the exact answers Python gave for them.
+A build skeleton (CMake, a library target, a hello program), which only prints a version and checks your compiler.
+
+Python did the hard part (learning). NeuroX will do the part that matters in production: using the learned numbers to make predictions, in C++, as fast as possible. Phase 0 gave us the answer key, and the rest of the project is the C++ that has to reproduce it.
